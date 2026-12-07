@@ -1,1 +1,1 @@
-Tech stocks plummet due to AI spending concerns and weak earnings.
+Major AI labs and security agencies jointly addressed emerging cryptographic vulnerabilities.
