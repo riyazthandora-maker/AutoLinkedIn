@@ -1,1 +1,1 @@
-Major AI labs and security agencies jointly addressed emerging cryptographic vulnerabilities.
+OpenAI launches Skydive, a voice-controlled interface that lets users manage computers at high speeds.
